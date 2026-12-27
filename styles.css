@@ -205,10 +205,51 @@ body {
 }
 
 .ganesha-emblem {
-  width: clamp(86px, 14vw, 114px);
+  position: relative;
+  width: clamp(76px, 12vw, 96px);
   height: auto;
   margin: 0 auto 22px;
   filter: drop-shadow(0 0 22px rgba(212, 175, 55, 0.25));
+}
+
+.ganesha-emblem::before,
+.ganesha-emblem::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 13px;
+  height: clamp(56px, 7vw, 82px);
+  background:
+    linear-gradient(90deg,
+      transparent 0 2px,
+      rgba(212, 175, 55, 0.82) 2px 4px,
+      transparent 4px 8px,
+      rgba(243, 223, 162, 0.72) 8px 11px,
+      transparent 11px);
+  border-radius: 999px;
+  opacity: 0.9;
+}
+
+.ganesha-emblem::before {
+  right: calc(100% + 14px);
+  transform: translateY(-50%);
+}
+
+.ganesha-emblem::after {
+  left: calc(100% + 14px);
+  transform: translateY(-50%);
+  background:
+    linear-gradient(90deg,
+      transparent 0 2px,
+      rgba(243, 223, 162, 0.72) 2px 5px,
+      transparent 5px 9px,
+      rgba(212, 175, 55, 0.82) 9px 11px,
+      transparent 11px);
+}
+
+.ganesha-emblem::before {
+  box-shadow:
+    -22px -18px 0 -7px rgba(212, 175, 55, 0.0);
 }
 
 .ganesha-emblem svg {
@@ -216,6 +257,13 @@ body {
   width: 100%;
   height: auto;
 }
+.ganesha-emblem img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: sepia(0.15) saturate(1.12) brightness(1.06);
+}
+
 
 .hero-cordial {
   font-size: clamp(2.8rem, 6.5vw, 4.2rem);
@@ -350,6 +398,13 @@ body {
   color: var(--gold-light);
   font-family: var(--font-cursive);
   font-weight: 400;
+}
+
+.rsvp-phone {
+  color: var(--gold-light) !important;
+  font-size: clamp(1.15rem, 2.2vw, 1.42rem) !important;
+  letter-spacing: 0.12em;
+  margin-top: 6px !important;
 }
 
 .scratch-frame-outer {
@@ -591,13 +646,15 @@ body {
   }
 }
 
-/* ==================== 5. DAYS OF JOY (4 SQUOVAL EVENTS) ==================== */
+/* ==================== 5. DAYS OF JOY (6 SQUOVAL EVENTS) ==================== */
 .events-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(24px, 3.5vw, 36px);
   max-width: 760px;
   margin: 0 auto;
+  justify-content: center;
+  justify-items: center;
 }
 
 @media (min-width: 1024px) {
@@ -606,14 +663,15 @@ body {
   }
 
   .events-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    max-width: none;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 900px;
     gap: 24px;
   }
 }
 
 .event-item {
   display: flex;
+  width: 100%;
   flex-direction: column;
   align-items: center;
   text-align: center;
@@ -666,6 +724,17 @@ body {
 .event-art-haldi img {
   transform: scale(1.08);
 }
+.event-art-chak-pooja img {
+  transform: scale(1.22);
+  object-position: center 58%;
+}
+.event-art-bhaat img {
+  object-position: center 25%;
+  transform: scale(1.25);
+}
+.event-art-reception img {
+  transform: scale(1.05);
+}
 
 /* Rich placeholder gradients until real event photos are placed in assets/ */
 .event-art-engagement {
@@ -687,6 +756,16 @@ body {
   background:
     radial-gradient(circle at 50% 34%, rgba(186, 158, 96, 0.34), transparent 62%),
     linear-gradient(160deg, #101F42 0%, #081229 58%, #161834 100%);
+}
+.event-art-chak-pooja {
+  background:
+    radial-gradient(circle at 50% 34%, rgba(244, 196, 78, 0.38), transparent 62%),
+    linear-gradient(160deg, #332415 0%, #171A38 58%, #090D21 100%);
+}
+.event-art-bhaat {
+  background:
+    radial-gradient(circle at 50% 34%, rgba(212, 175, 55, 0.36), transparent 62%),
+    linear-gradient(160deg, #282316 0%, #101C3A 58%, #070C1E 100%);
 }
 
 /* Celestial Sun / Moon Badge Resting on the Squoval Outline */
