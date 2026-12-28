@@ -436,6 +436,74 @@ body {
   white-space: nowrap;
 }
 
+.warm-regards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 760px;
+  margin: 0 auto;
+  gap: clamp(24px, 5vw, 64px);
+}
+
+.warm-regards-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--text-secondary);
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 5.4vw, 1.5rem);
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.45;
+}
+
+.warm-regards-column p {
+  margin: 0;
+}
+
+.warm-regards-pair {
+  margin-top: 14px !important;
+}
+
+.welcome-name-list {
+  display: grid;
+  gap: 5px;
+  max-width: 760px;
+  margin: 0 auto;
+  color: var(--text-secondary);
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 5.4vw, 1.5rem);
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.45;
+}
+
+.warm-regards-column p,
+.welcome-name-list p {
+  color: var(--text-secondary);
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2.88vw, 1.86rem);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.45;
+  white-space: nowrap;
+}
+
+@media (min-width: 681px) {
+  .family-note-heading {
+    font-size: clamp(2.16rem, 4.32vw, 2.736rem);
+  }
+
+  .family-blessings-section .family-note-heading,
+  .family-blessings-section .rsvp-name,
+  .family-blessings-section .rsvp-phone {
+    font-size: clamp(2.16rem, 4.32vw, 2.736rem);
+  }
+}
+
+.welcome-name-list p {
+  margin: 0;
+}
+
 .family-amp {
   color: var(--gold-light);
   font-family: var(--font-cursive);
@@ -1215,6 +1283,32 @@ body {
     font-size: clamp(1rem, 3.2vw, 1.25rem);
     letter-spacing: 0;
     white-space: normal;
+  }
+
+  .warm-regards-column p,
+  .welcome-name-list p {
+    font-size: clamp(1rem, 3.2vw, 1.25rem);
+    letter-spacing: 0;
+    white-space: normal;
+  }
+
+  .warm-regards-grid {
+    width: 100%;
+    max-width: 520px;
+    gap: clamp(10px, 4vw, 18px);
+  }
+
+  .warm-regards-column,
+  .welcome-name-list {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height: 1.45;
+    white-space: normal;
+  }
+
+  .welcome-name-list {
+    width: 100%;
   }
 
   .hero-cordial {
