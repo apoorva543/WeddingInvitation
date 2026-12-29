@@ -1,0 +1,77 @@
+name: Deploy wedding invitations to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && github.event.repository.name == 'WeddingInvitation'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: Check out the family invitation
+        uses: actions/checkout@v6
+        with:
+          ref: refs/heads/main
+          path: family-source
+          persist-credentials: false
+
+      - name: Check out the friends invitation
+        uses: actions/checkout@v6
+        with:
+          ref: refs/heads/friends
+          path: friends-source
+          persist-credentials: false
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Assemble both invitations
+        shell: bash
+        run: |
+          mkdir -p _site/family _site/friends
+          cp -R family-source/index.html family-source/styles.css family-source/script.js family-source/assets _site/family/
+          cp -R friends-source/index.html friends-source/styles.css friends-source/script.js friends-source/assets _site/friends/
+          test -s _site/family/assets/wedding-preview.jpg
+
+          cat > _site/index.html <<'HTML'
+          <!doctype html>
+          <html lang="en">
+          <head>
+            <meta charset="utf-8" />
+            <meta name="viewport" content="width=device-width, initial-scale=1" />
+            <meta http-equiv="refresh" content="0; url=./family/" />
+            <title>Rishabh &amp; Apoorva — Wedding Invitation</title>
+          </head>
+          <body>
+            <a href="./family/">Open the wedding invitation</a>
+          </body>
+          </html>
+          HTML
+
+      - name: Upload both invitations
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish both invitations
+        id: deployment
+        uses: actions/deploy-pages@v4

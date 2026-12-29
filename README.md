@@ -13,3 +13,12 @@
 
 ## Running in VS Code
 Open `index.html` directly or use **Open with Live Server**. No build step is required.
+
+## GitHub Pages
+
+A repo admin must rename this repository to `WeddingInvitation` under **Settings → General** and select **Settings → Pages → Build and deployment → Source → GitHub Actions**. Then run **Deploy wedding invitations to GitHub Pages** from the **Actions** tab on `main` for the first deployment.
+
+- [Family invitation](https://apoorva543.github.io/WeddingInvitation/family/) comes from `main`.
+- [Friends invitation](https://apoorva543.github.io/WeddingInvitation/friends/) comes from `friends`.
+
+Pushes to either branch rebuild and publish both invitations together. The default project URL opens the family invitation. Share the audience-specific URLs above so each link uses its own preview metadata.
