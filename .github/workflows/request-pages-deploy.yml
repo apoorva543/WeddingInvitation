@@ -1,0 +1,17 @@
+name: Request Pages deployment for friends
+
+on:
+  push:
+    branches: [friends]
+
+jobs:
+  request-deployment:
+    if: github.event.repository.name == 'WeddingInvitation'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Start the Pages workflow on main
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy-pages.yml --repo "$GITHUB_REPOSITORY" --ref main
