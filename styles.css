@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Rishabh & Apoorva — Midnight Navy & Champagne Gold Wedding Invitation
+   Apoorva & Rishabh — Midnight Navy & Champagne Gold Wedding Invitation
    ========================================================================== */
 
 :root {
@@ -247,23 +247,18 @@ body {
       transparent 11px);
 }
 
-.ganesha-emblem::before {
-  box-shadow:
-    -22px -18px 0 -7px rgba(212, 175, 55, 0.0);
-}
-
 .ganesha-emblem svg {
   display: block;
   width: 100%;
   height: auto;
 }
+
 .ganesha-emblem img {
   display: block;
   width: 100%;
   height: auto;
   filter: sepia(0.15) saturate(1.12) brightness(1.06);
 }
-
 
 .hero-cordial {
   font-size: clamp(2.8rem, 6.5vw, 4.2rem);
@@ -299,50 +294,8 @@ body {
   font-family: var(--font-cursive);
   font-weight: 400;
   color: var(--gold-main);
-  font-size: 0.7em;
+  font-size: 1.15em;
   padding: 0 0.08em;
-}
-
-.hero-parents {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  width: min(680px, 82%);
-  margin: clamp(20px, 3vw, 28px) auto 0;
-  gap: clamp(24px, 6vw, 72px);
-  text-align: center;
-}
-
-.hero-parent-column {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  min-width: 0;
-}
-
-.hero-parent-label {
-  margin: 0 0 10px;
-  color: var(--gold-main);
-  font-family: var(--font-serif);
-  font-size: clamp(1.05rem, 2vw, 1.28rem);
-  letter-spacing: 0.04em;
-}
-
-.hero-parent-name {
-  margin: 0;
-  color: var(--text-primary);
-  font-family: var(--font-serif);
-  font-size: clamp(1.18rem, 2.25vw, 1.48rem);
-  line-height: 1.3;
-  letter-spacing: 0.02em;
-  white-space: nowrap;
-  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
-}
-
-.hero-parent-amp {
-  color: var(--gold-main);
-  font-family: var(--font-cursive);
-  font-size: clamp(1.45rem, 3vw, 2rem);
-  line-height: 1.05;
 }
 
 .hero-subnote {
@@ -395,126 +348,6 @@ body {
 
 .reveal-date-section .section-cursive {
   margin-bottom: 36px;
-}
-
-/* ==================== 3. SPECIAL BLESSINGS ==================== */
-.family-blessings-section {
-  text-align: center;
-}
-
-.family-blessings-section .section-cursive {
-  margin-bottom: clamp(20px, 3vw, 30px);
-  font-size: clamp(3.6rem, 8.4vw, 5.4rem);
-}
-
-.family-note-group + .family-note-group {
-  margin-top: clamp(22px, 4vw, 32px);
-}
-
-.family-note-heading {
-  margin: 0 0 8px;
-  color: var(--gold-light);
-  font-family: var(--font-serif);
-  font-size: clamp(1.8rem, 3.6vw, 2.28rem);
-  font-weight: 500;
-  letter-spacing: 0.08em;
-}
-
-.family-name-list {
-  display: grid;
-  gap: 4px;
-}
-
-.family-name-list p {
-  margin: 0;
-  color: var(--text-secondary);
-  font-family: var(--font-serif);
-  font-size: clamp(1.5rem, 2.88vw, 1.86rem);
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  line-height: 1.45;
-  white-space: nowrap;
-}
-
-.warm-regards-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  max-width: 760px;
-  margin: 0 auto;
-  gap: clamp(24px, 5vw, 64px);
-}
-
-.warm-regards-column {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  color: var(--text-secondary);
-  font-family: var(--font-serif);
-  font-size: clamp(1rem, 5.4vw, 1.5rem);
-  font-weight: 600;
-  letter-spacing: 0;
-  line-height: 1.45;
-}
-
-.warm-regards-column p {
-  margin: 0;
-}
-
-.warm-regards-pair {
-  margin-top: 14px !important;
-}
-
-.welcome-name-list {
-  display: grid;
-  gap: 5px;
-  max-width: 760px;
-  margin: 0 auto;
-  color: var(--text-secondary);
-  font-family: var(--font-serif);
-  font-size: clamp(1rem, 5.4vw, 1.5rem);
-  font-weight: 600;
-  letter-spacing: 0;
-  line-height: 1.45;
-}
-
-.warm-regards-column p,
-.welcome-name-list p {
-  color: var(--text-secondary);
-  font-family: var(--font-serif);
-  font-size: clamp(1.5rem, 2.88vw, 1.86rem);
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  line-height: 1.45;
-  white-space: nowrap;
-}
-
-@media (min-width: 681px) {
-  .family-note-heading {
-    font-size: clamp(2.16rem, 4.32vw, 2.736rem);
-  }
-
-  .family-blessings-section .family-note-heading,
-  .family-blessings-section .rsvp-name,
-  .family-blessings-section .rsvp-phone {
-    font-size: clamp(2.16rem, 4.32vw, 2.736rem);
-  }
-}
-
-.welcome-name-list p {
-  margin: 0;
-}
-
-.family-amp {
-  color: var(--gold-light);
-  font-family: var(--font-cursive);
-  font-weight: 400;
-}
-
-.rsvp-phone {
-  color: var(--gold-light) !important;
-  font-size: clamp(1.15rem, 2.2vw, 1.42rem) !important;
-  letter-spacing: 0.12em;
-  margin-top: 6px !important;
 }
 
 .scratch-frame-outer {
@@ -756,27 +589,15 @@ body {
   }
 }
 
-/* ==================== 5. DAYS OF JOY (6 SQUOVAL EVENTS) ==================== */
+/* ==================== 4. DAYS OF JOY (4 SQUOVAL EVENTS) ==================== */
 .events-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(24px, 3.5vw, 36px);
-  max-width: 760px;
+  max-width: 1200px;
   margin: 0 auto;
   justify-content: center;
   justify-items: center;
-}
-
-@media (min-width: 1024px) {
-  #events > .container {
-    max-width: 1200px;
-  }
-
-  .events-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    max-width: 900px;
-    gap: 24px;
-  }
 }
 
 .event-item {
@@ -789,7 +610,7 @@ body {
 
 .squoval-frame {
   position: relative;
-  width: min(100%, 260px);
+  width: min(100%, 374px);
   aspect-ratio: 4 / 5;
   padding: 9px;
   border-radius: 52px;
@@ -834,14 +655,7 @@ body {
 .event-art-haldi img {
   transform: scale(1.08);
 }
-.event-art-chak-pooja img {
-  transform: scale(1.22);
-  object-position: center 58%;
-}
-.event-art-bhaat img {
-  object-position: center 25%;
-  transform: scale(1.25);
-}
+
 .event-art-reception img {
   transform: scale(1.05);
 }
@@ -866,16 +680,6 @@ body {
   background:
     radial-gradient(circle at 50% 34%, rgba(186, 158, 96, 0.34), transparent 62%),
     linear-gradient(160deg, #101F42 0%, #081229 58%, #161834 100%);
-}
-.event-art-chak-pooja {
-  background:
-    radial-gradient(circle at 50% 34%, rgba(244, 196, 78, 0.38), transparent 62%),
-    linear-gradient(160deg, #332415 0%, #171A38 58%, #090D21 100%);
-}
-.event-art-bhaat {
-  background:
-    radial-gradient(circle at 50% 34%, rgba(212, 175, 55, 0.36), transparent 62%),
-    linear-gradient(160deg, #282316 0%, #101C3A 58%, #070C1E 100%);
 }
 
 /* Celestial Sun / Moon Badge Resting on the Squoval Outline */
@@ -954,7 +758,7 @@ body {
   }
 }
 
-/* ==================== 7. COMPACT VENUE CARD ==================== */
+/* ==================== 6. COMPACT VENUE CARD ==================== */
 .venue-cards-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1072,7 +876,7 @@ body {
   cursor: wait;
 }
 
-/* ==================== 8. CAPTURED MOMENTS (COVERFLOW, NO TEXT) ==================== */
+/* ==================== 7. CAPTURED MOMENTS (COVERFLOW, NO TEXT) ==================== */
 .coverflow-wrapper {
   position: relative;
   display: flex;
@@ -1184,7 +988,369 @@ body {
   background: var(--gold-light);
 }
 
-/* ==================== 9. UNTIL FOREVER BEGINS (FINALE) ==================== */
+/* ==================== 8. RSVP & QUESTIONNAIRE ==================== */
+.rsvp-card {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: clamp(28px, 5vw, 46px);
+  border-radius: 22px;
+  background: var(--bg-card);
+  border: 1px solid var(--gold-line);
+  box-shadow:
+    0 26px 68px rgba(0, 0, 0, 0.5),
+    inset 0 0 0 6px rgba(212, 175, 55, 0.05);
+  backdrop-filter: blur(12px);
+}
+
+.rsvp-form,
+.lantern-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: none;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.field-label {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--gold-light);
+  letter-spacing: 0.02em;
+}
+
+.field-label em {
+  font-style: normal;
+  color: var(--gold-main);
+}
+
+.field-group input[type="text"],
+.field-group textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  background: rgba(3, 7, 19, 0.72);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 16px; /* Prevents iOS Safari zoom on focus */
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.field-group textarea {
+  resize: vertical;
+  min-height: 92px;
+}
+
+.field-group input::placeholder,
+.field-group textarea::placeholder {
+  color: rgba(176, 186, 212, 0.52);
+}
+
+.field-group input:focus,
+.field-group textarea:focus {
+  border-color: var(--gold-main);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.16);
+}
+
+.pill-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pill-choice {
+  position: relative;
+  display: inline-flex;
+  cursor: pointer;
+}
+
+.pill-choice input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.pill-choice span {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  background: rgba(4, 9, 23, 0.6);
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  line-height: 1.3;
+  transition: all 0.22s ease;
+}
+
+.pill-choice:hover span {
+  border-color: rgba(243, 223, 162, 0.65);
+  color: var(--text-primary);
+}
+
+.pill-choice input:checked + span {
+  background: linear-gradient(135deg, #F6E2A5, #D4AF37);
+  border-color: var(--gold-bright);
+  color: #070D1D;
+  font-weight: 600;
+  box-shadow: 0 4px 16px rgba(212, 175, 55, 0.28);
+}
+
+.pill-choice input:focus-visible + span {
+  outline: 2px solid var(--gold-bright);
+  outline-offset: 2px;
+}
+
+.soft-rule {
+  height: 1px;
+  margin: 4px 0;
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.28), transparent);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 15px 24px;
+  margin-top: 4px;
+}
+
+.form-status {
+  margin: 0;
+  min-height: 1.2em;
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--gold-light);
+}
+
+.rsvp-confirmation {
+  text-align: center;
+  padding: 20px 8px;
+}
+
+.confirm-star {
+  display: inline-block;
+  font-size: 2rem;
+  color: var(--gold-main);
+  margin-bottom: 10px;
+}
+
+.rsvp-confirmation h3 {
+  margin: 0 0 10px;
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 500;
+  color: var(--gold-light);
+}
+
+.rsvp-confirmation p {
+  margin: 0 auto 24px;
+  max-width: 460px;
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+.subtle-link-btn {
+  background: none;
+  border: none;
+  padding: 6px 4px;
+  color: var(--gold-main);
+  font-size: 0.84rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.45);
+  cursor: pointer;
+}
+
+/* ==================== 9. LANTERN WISHES SKY ==================== */
+.lantern-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.85fr);
+  gap: 28px;
+  align-items: stretch;
+}
+
+.lantern-sky-box {
+  position: relative;
+  min-height: 460px;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.32);
+  background:
+    radial-gradient(ellipse 80% 70% at 50% 85%, rgba(12, 26, 62, 0.45) 0%, transparent 72%),
+    linear-gradient(180deg, #02050F 0%, #050B1D 55%, #071029 100%);
+  box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.72), 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+
+#lantern-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.sky-empty-prompt {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+  pointer-events: none;
+  color: var(--text-muted);
+  transition: opacity 0.5s ease;
+}
+
+.sky-empty-prompt.is-hidden {
+  opacity: 0;
+}
+
+.sky-empty-prompt span {
+  font-size: 1.4rem;
+  color: rgba(212, 175, 55, 0.65);
+  margin-bottom: 10px;
+}
+
+.sky-empty-prompt p {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.18rem;
+  line-height: 1.5;
+}
+
+.wish-popover {
+  position: absolute;
+  left: 50%;
+  bottom: 22px;
+  transform: translateX(-50%);
+  width: min(calc(100% - 32px), 380px);
+  padding: 18px 22px;
+  border-radius: 16px;
+  background: rgba(5, 11, 27, 0.92);
+  border: 1px solid rgba(243, 223, 162, 0.45);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.72), 0 0 28px rgba(212, 175, 55, 0.16);
+  backdrop-filter: blur(12px);
+  z-index: 4;
+}
+
+.wish-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.wish-popover-text {
+  margin: 0 20px 10px 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.18rem;
+  color: var(--text-primary);
+  line-height: 1.45;
+}
+
+.wish-popover-author {
+  display: block;
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+
+.lantern-form-card {
+  padding: 30px 26px;
+  border-radius: 22px;
+  background: var(--bg-card);
+  border: 1px solid var(--gold-line);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.48), 0 0 36px rgba(212, 175, 55, 0.08);
+  backdrop-filter: blur(12px);
+}
+
+.lantern-form-card h3 {
+  margin: 0 0 6px;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 1.68rem;
+  color: var(--gold-light);
+}
+
+.lantern-form-sub {
+  margin: 0 0 22px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.color-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.color-pill {
+  position: relative;
+  cursor: pointer;
+}
+
+.color-pill input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.color-pill span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  background: rgba(3, 7, 19, 0.65);
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  transition: all 0.2s ease;
+}
+
+.color-pill input:checked + span {
+  border-color: var(--gold-light);
+  background: rgba(212, 175, 55, 0.18);
+  color: var(--text-primary);
+}
+
+.swatch {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.swatch-amber { background: #F7B733; box-shadow: 0 0 8px #F7B733; }
+.swatch-ruby { background: #E94066; box-shadow: 0 0 8px #E94066; }
+.swatch-violet { background: #A864F5; box-shadow: 0 0 8px #A864F5; }
+.swatch-sapphire { background: #38BDF8; box-shadow: 0 0 8px #38BDF8; }
+.swatch-emerald { background: #34D399; box-shadow: 0 0 8px #34D399; }
+
+.lantern-count-note {
+  margin: -6px 0 0;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* ==================== 10. UNTIL FOREVER BEGINS (FINALE) ==================== */
 .finale-section {
   text-align: center;
   padding-top: clamp(86px, 12vw, 136px);
@@ -1219,7 +1385,7 @@ body {
   font-size: clamp(2.8rem, 7vw, 4.6rem);
   line-height: 1;
   font-variant-numeric: tabular-nums;
-  color: var(--gold-light);
+  color: var(--text-primary);
   text-shadow: 0 0 28px rgba(212, 175, 55, 0.42);
 }
 
@@ -1229,17 +1395,27 @@ body {
   font-weight: 600;
   letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: var(--text-muted);
+  color: var(--gold-light);
 }
 
 .finale-divider {
   margin-top: 44px;
 }
 
+.finale-thank-you {
+  margin: 0 0 16px;
+  font-family: var(--font-serif);
+  font-size: min(42px, 4.2vw);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
 .finale-names {
   margin: 26px 0 0;
   font-family: var(--font-serif);
-  font-size: 80px;
+  font-size: min(80px, 7.2vw);
   font-weight: 500;
   letter-spacing: 0.14em;
   color: var(--gold-light);
@@ -1270,71 +1446,17 @@ body {
 }
 
 /* ==================== RESPONSIVE ==================== */
+@media (max-width: 900px) {
+  .lantern-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lantern-sky-box {
+    min-height: 400px;
+  }
+}
+
 @media (max-width: 680px) {
-  .family-blessings-section .section-cursive {
-    font-size: clamp(2.4rem, 8vw, 2.8rem);
-  }
-
-  .family-note-heading {
-    font-size: clamp(1.2rem, 4vw, 1.45rem);
-  }
-
-  .family-name-list p {
-    font-size: clamp(1rem, 3.2vw, 1.25rem);
-    letter-spacing: 0;
-    white-space: normal;
-  }
-
-  .warm-regards-column p,
-  .welcome-name-list p {
-    font-size: clamp(1rem, 3.2vw, 1.25rem);
-    letter-spacing: 0;
-    white-space: normal;
-  }
-
-  .warm-regards-grid {
-    width: 100%;
-    max-width: 520px;
-    gap: clamp(10px, 4vw, 18px);
-  }
-
-  .warm-regards-column,
-  .welcome-name-list {
-    font-size: 16px;
-    font-weight: 600;
-    letter-spacing: 0;
-    line-height: 1.45;
-    white-space: normal;
-  }
-
-  .welcome-name-list {
-    width: 100%;
-  }
-
-  .hero-cordial {
-    font-size: clamp(2rem, 8vw, 2.5rem);
-    line-height: 1.2;
-    white-space: nowrap;
-  }
-
-  .hero-parents {
-    width: 92%;
-    gap: clamp(10px, 4vw, 22px);
-  }
-
-  .hero-parent-label {
-    font-size: clamp(0.88rem, 3.5vw, 1.08rem);
-  }
-
-  .hero-parent-name {
-    font-size: clamp(0.78rem, 3.15vw, 1rem);
-    white-space: normal;
-  }
-
-  .hero-parent-amp {
-    font-size: clamp(1.25rem, 5vw, 1.55rem);
-  }
-
   .finale-cursive {
     font-size: 45px;
     white-space: nowrap;
@@ -1370,14 +1492,14 @@ body {
   .couple-names {
     flex-direction: column;
     align-items: center;
-    gap: clamp(10px, 2.6vw, 16px);
+    gap: 0;
     white-space: normal;
     font-size: clamp(3rem, 12vw, 4.4rem);
     line-height: 0.9;
   }
 
   .couple-names .amp {
-    line-height: 1.25;
+    line-height: 0.72;
   }
 
   .timeline-item {
@@ -1416,17 +1538,6 @@ body {
   .finale-cursive {
     width: calc(100% + 24px);
     margin-left: -12px;
-  }
-
-  .family-name-list p {
-    font-size: clamp(0.85rem, 4.1vw, 1rem);
-  }
-
-  .family-name-list .rsvp-name {
-    width: calc(100% - 6px);
-    margin-inline: auto;
-    font-size: clamp(1rem, 5.4vw, 1.5rem);
-    white-space: nowrap;
   }
 
   .events-grid {
